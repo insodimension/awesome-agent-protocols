@@ -121,6 +121,7 @@ _How agents pay — authorization, checkout, stablecoins._
 - [Universal Commerce Protocol (UCP)](https://ucp.dev) 📐 - Google + Shopify (Etsy, Target, Walmart, Wayfair). Product discovery through checkout. `spec/standard`
 - [Cloudflare Pay Per Crawl](https://developers.cloudflare.com/ai-crawl-control/features/pay-per-crawl/what-is-pay-per-crawl/) 🔌 - HTTP 402 micropayments for AI crawlers, per request. `protocol`
 - [Animica Paid Crawl](https://animica.dev/.well-known/paid-crawl) 🔌 - Self-hostable HTTP 402 per-page pricing for AI crawlers, declaring terms in robots.txt and enforcing them through a fail-open decision endpoint, with post-quantum ML-DSA-65 licences a crawler can present as proof of what it licensed. `protocol`
+- [IMBA Wallet Agent API & MCP](https://github.com/IMBAwallet/agent-mcp) - Ed25519 prepaid spend-only agent commerce surface (virtual Visa/Mastercard cards, 150+ country travel eSIMs, 20,000+ gift cards) with zero crypto-withdrawal endpoints, A2A Agent Card, OpenAPI 3.0.3, and keyless Streamable HTTP docs MCP. [Agent Card](https://imbawallet.com/.well-known/agent.json) · [Docs](https://api-docs.imbawallet.com/agent)
 
 ## Formats and conventions
 
