@@ -61,6 +61,7 @@ _Cross-vendor, cross-framework agent collaboration._
 - [HCS-10 OpenConvAI](https://hol.org/docs/standards/hcs-10/) 🔌 - Agent messaging over Hedera Consensus Service topics. Tamper-proof, broker-less. `protocol`
 - [ACNBP](https://arxiv.org/abs/2506.13590) 🔌 - Draft academic. Discovery → negotiation → binding handshake with PKI signatures. `protocol`
 - [W3C AI Agent Protocol CG](https://www.w3.org/community/agentprotocol/) 📐 - W3C community group for decentralized agent identity and discovery. Ships ANP. `spec/standard`
+- [Poppy (Personal Agent Protocol)](https://github.com/personal-agent-protocol/personal-agent-protocol) 🔌 - Well-known JSON discovery plus MCP and A2A endpoints so a person's own agent can be found and talked to directly, with owner takeover; live implementation TwinID Network (Twin) at https://ai.0757.top is free with no registration and never quotes, commits, signs or pays. `protocol`
 
 ## Agent to UI
 
