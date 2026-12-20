@@ -60,6 +60,7 @@ _Cross-vendor, cross-framework agent collaboration._
 - [Coral](https://docs.coralos.ai/) 🔌 - MCP-native coordination. @mention-addressed threads, on-chain micropayments. `protocol`
 - [HCS-10 OpenConvAI](https://hol.org/docs/standards/hcs-10/) 🔌 - Agent messaging over Hedera Consensus Service topics. Tamper-proof, broker-less. `protocol`
 - [ACNBP](https://arxiv.org/abs/2506.13590) 🔌 - Draft academic. Discovery → negotiation → binding handshake with PKI signatures. `protocol`
+- [ReMynd](https://github.com/move37-com/remynd-mcp) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 - [W3C AI Agent Protocol CG](https://www.w3.org/community/agentprotocol/) 📐 - W3C community group for decentralized agent identity and discovery. Ships ANP. `spec/standard`
 
 ## Agent to UI
