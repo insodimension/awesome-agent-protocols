@@ -105,6 +105,7 @@ _How agents are named, found, and trusted._
 _Agents on the web — page tools, crawl permissions._
 
 - [WebMCP](https://webmcp.link) 🔌 - W3C (Google, Microsoft). `navigator.modelContext` browser API exposing in-page tools to agents. `protocol`
+  - [Health Vietnam](https://healthvietnam.com/en/ai-agent) - Public zero-auth multilingual medical reference combining Streamable HTTP MCP (12 tools, 60 clinical calculators), WebMCP, A2A Agent Card, `AGENTS.md`, and `llms.txt`. [MCP](https://healthvietnam.com/.well-known/mcp.json) | [AGENTS.md](https://healthvietnam.com/agents.md) | [GitHub](https://github.com/healthvietnam/healthvietnam.com) `framework`
 - [Web-Agent Protocol (WAP)](https://www.otatech.ai/wap) 📄 - Record browser interactions via extension, replay them for autonomous web agents. `format/convention`
 - [TDMRep](https://www.w3.org/community/tdmrep/) 📐 - W3C. Machine-readable mining permissions in HTTP headers, `.well-known`, or HTML. `spec/standard`
 
