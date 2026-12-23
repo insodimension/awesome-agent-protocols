@@ -138,7 +138,6 @@ _Files, not messages. Often called "protocols" — they're not._
 
 _Who stewards the open agent stack._
 
-
 - [Agentic AI Foundation](https://aaif.io) 📐 - Linux Foundation. Co-founded by Anthropic, Block, OpenAI. Homes MCP, AGENTS.md, Goose. `spec/standard`
 - [Linux Foundation — A2A](https://www.linuxfoundation.org/projects) 📐 - Hosts A2A (+ absorbed IBM ACP), AP2, and related infra. `spec/standard`
 - [OpenAPI Initiative](https://www.openapis.org) 📐 - OpenAPI + Arazzo. The schema layer agent protocols build on. `spec/standard`
