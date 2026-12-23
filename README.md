@@ -132,6 +132,7 @@ _Files, not messages. Often called "protocols" — they're not._
 - [llms.txt](https://llmstxt.org) 📄 - Markdown at site root listing LLM-readable content. Fetched by coding agents, not yet honored by major crawlers. `format/convention`
 - [ai.txt](https://site.spawning.ai/spawning-ai-txt) 📄 - Usage permissions for AI (no-training, no-inference, allow-RAG). Sits next to `robots.txt`. `format/convention`
 - [JSONL transcripts](https://jsonlines.org) 📄 - One JSON object per line. How Claude Code, Codex, and others persist sessions. A log format, not a wire protocol. `format/convention`
+- [SRP (Smart Repository Protocol)](https://github.com/DevSmartSrp/smart-repository-protocol) 📄 - Repository-layer `.srp/` files declaring identity, contracts, formal unknowns and change impact for AI agents, with schemas and a validator. `format/convention`
 
 ## Governance
 
