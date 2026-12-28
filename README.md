@@ -19,6 +19,8 @@
 - [Governance](#governance)
 - [Surveys](#surveys)
 - [Examples](#examples)
+- [Related](#related)
+- [Skills](#skills)
 
 ## Foundations
 
@@ -33,7 +35,7 @@ _The editor-tooling protocols that predate agents. Same idea — decouple client
 _How an agent calls tools, reads data, and gets context._
 
 - [Model Context Protocol (MCP)](https://modelcontextprotocol.io) 🔌 - Anthropic. JSON-RPC 2.0 over stdio or Streamable HTTP. Connects LLM hosts to tools, resources, and prompts. Now under the Linux Foundation. 2026-07-28 revision goes stateless with no initialize handshake. `protocol`
-  - [Tools](https://modelcontextprotocol.io/specification/2025-11-25/server/tools) 🔌 - `tools/list` + `tools/call`. JSON-Schema-typed callable functions. `protocol`
+  - [Tools](https://modelcontextprotocol.io/specification/2025-11-25/server/tools) - 🔌 `tools/list` + `tools/call`. JSON-Schema-typed callable functions. `protocol`.
   - [Resources](https://modelcontextprotocol.io/specification/2025-06-18/server/resources) 🔌 - URI-addressed readable context (files, rows, blobs) with subscriptions. `protocol`
   - [Prompts](https://modelcontextprotocol.io/specification/2025-06-18/server/prompts) 🔌 - Server-defined parameterized prompt templates, surfaced as slash commands. `protocol`
   - [Sampling](https://modelcontextprotocol.io/specification/2025-11-25/client/sampling) 🔌 - Server asks the client for an LLM completion. Supports tool use + `toolChoice`. Deprecated in 2026-07-28. `protocol`
@@ -41,6 +43,7 @@ _How an agent calls tools, reads data, and gets context._
   - [Roots](https://modelcontextprotocol.io/specification/2025-11-25/client/roots) 🔌 - Client declares which `file://` paths servers may touch. Deprecated in 2026-07-28. `protocol`
   - [Apps (SEP-1865)](https://github.com/modelcontextprotocol/ext-apps) 🔌 - Servers ship interactive HTML UI as `ui://` resources, rendered in a sandboxed iframe. Live as the first official MCP extension. `protocol`
   - [Registry](https://github.com/modelcontextprotocol/registry) 📐 - Public server catalog + REST API. Standardized `server.json` publish format. `spec/standard`
+- [Open Legal Intake Protocol](https://github.com/olip-ai/olip) 🔌 - Draft protocol for exchanging a reviewed legal inquiry with one selected professional and returning a receipt. `protocol`
 - [OpenAI Apps SDK](https://developers.openai.com/apps-sdk) 🔌 - ChatGPT app = server logic + embedded widget. Converging with the MCP Apps extension. `protocol`
 - [agents.json](https://github.com/wild-card-ai/agents-json) 📐 - Wildcard AI. Layered on OpenAPI — adds flows, links, and auth so agents can drive REST APIs. `spec/standard`
 - [NLWeb](https://github.com/microsoft/NLWeb) 🔌 - Microsoft. Turns a website into a conversational, agent-queryable endpoint. `protocol`
@@ -114,9 +117,9 @@ _How agents pay — authorization, checkout, stablecoins._
 
 - [AP2](https://ap2-protocol.org) 🔌 - Google + 60 partners. A2A extension. Cryptographically signed Mandates for agent-led payments, cards + stablecoins. `protocol`
 - [x402](https://github.com/x402-foundation/x402) 🔌 - Coinbase / Linux Foundation. HTTP 402 with stablecoin payment in a header. Pay-per-call APIs. `protocol`
-  - [AgentServices](https://agentservices.to) - Paid data APIs over x402 pay-per-call: 54 services, 41 paid endpoints, 37 MCP tools. [Discovery](https://agentservices.to/.well-known/x402) | [OpenAPI](https://api.agentservices.to/openapi.json) `framework`
-  - [AffixIO](https://www.npmjs.com/package/affixio) - Agentic Pay Kit: host-side action attestation before x402 pay plus MCP tool gating and agent trust issuance. [GitHub](https://github.com/AffixIO/SDK) | [Docs](https://www.affix-io.com/agent-trust/) `framework`
-  - [HostDeFi](https://hostdefi.com/) - Token-safety scanner API with A2A agent card, MCP endpoint and x402 per-call pricing. [Agent Card](https://hostdefi.com/.well-known/agent.json) | [Docs](https://hostdefi.com/docs/api/) `framework`
+  - [AgentServices](https://agentservices.to) - Paid data APIs over x402 pay-per-call: 54 services, 41 paid endpoints, 37 MCP tools. [Discovery](https://agentservices.to/.well-known/x402) | [OpenAPI](https://api.agentservices.to/openapi.json) `framework`.
+  - [AffixIO](https://www.npmjs.com/package/affixio) - Agentic Pay Kit: host-side action attestation before x402 pay plus MCP tool gating and agent trust issuance. [GitHub](https://github.com/AffixIO/SDK) | [Docs](https://www.affix-io.com/agent-trust/) `framework`.
+  - [HostDeFi](https://hostdefi.com/) - Token-safety scanner API with A2A agent card, MCP endpoint and x402 per-call pricing. [Agent Card](https://hostdefi.com/.well-known/agent.json) | [Docs](https://hostdefi.com/docs/api/) `framework`.
 - [Agentic Commerce Protocol (ACP)](https://www.agenticcommerce.dev) 🔌 - OpenAI + Stripe. Agent-led checkout with Shared Payment Tokens. Powers Instant Checkout in ChatGPT. `protocol`
 - [Universal Commerce Protocol (UCP)](https://ucp.dev) 📐 - Google + Shopify (Etsy, Target, Walmart, Wayfair). Product discovery through checkout. `spec/standard`
 - [Cloudflare Pay Per Crawl](https://developers.cloudflare.com/ai-crawl-control/features/pay-per-crawl/what-is-pay-per-crawl/) 🔌 - HTTP 402 micropayments for AI crawlers, per request. `protocol`
